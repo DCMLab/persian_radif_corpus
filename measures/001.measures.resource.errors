@@ -21,7 +21,7 @@ To reproduce: frictionless validate 001.measures.resource.json
             'next'],
  'stats': {'errors': 1,
            'warnings': 0,
-           'seconds': 0.008,
+           'seconds': 0.019,
            'md5': '85f9c22e51e182e7487b477adfa05e27',
            'sha256': 'dd95bbb8d116212e3506448de9e305b19614b98bf4bce38dec9a8cca156f7a08',
            'bytes': 605,

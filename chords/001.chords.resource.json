@@ -131,7 +131,7 @@
         "type": "string"
       },
       {
-        "name": "system_text",
+        "name": "staff_text",
         "type": "string"
       },
       {
@@ -142,8 +142,8 @@
       }
     ],
     "facet": "chords",
-    "identifier": "ID-9ilfuy65_eg",
-    "filepath": "chords/ID-9ilfuy65_eg.schema.yaml"
+    "identifier": "9ohKlSqsbk9UrQ",
+    "filepath": "chords/9ohKlSqsbk9UrQ.schema.yaml"
   },
   "creator": {
     "@context": "https://schema.org/",
