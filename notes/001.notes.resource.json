@@ -1,7 +1,7 @@
 {
-  "name": "2.notes",
+  "name": "001.notes",
   "type": "table",
-  "path": "2.notes.tsv",
+  "path": "001.notes.tsv",
   "scheme": "file",
   "format": "tsv",
   "mediatype": "text/tsv",

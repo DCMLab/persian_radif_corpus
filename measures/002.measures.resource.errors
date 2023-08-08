@@ -1,10 +1,10 @@
-To reproduce: frictionless validate 2.measures.resource.json
-============================================================
+To reproduce: frictionless validate 002.measures.resource.json
+==============================================================
 
-{'name': '2.measures',
+{'name': '002.measures',
  'type': 'table',
  'valid': False,
- 'place': '2.measures.tsv',
+ 'place': '002.measures.tsv',
  'labels': ['mc',
             'mn',
             'quarterbeats',
@@ -21,7 +21,7 @@ To reproduce: frictionless validate 2.measures.resource.json
             'next'],
  'stats': {'errors': 1,
            'warnings': 0,
-           'seconds': 0.016,
+           'seconds': 0.038,
            'md5': '96b93fa765b41e72655037c97eb2dc81',
            'sha256': '32768b66b0e98816cee959edc4553bea40b84d240c5fffe23dd90007d3c25661',
            'bytes': 725,

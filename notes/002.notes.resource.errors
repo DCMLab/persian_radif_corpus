@@ -1,10 +1,10 @@
-To reproduce: frictionless validate 2.notes.resource.json
-=========================================================
+To reproduce: frictionless validate 002.notes.resource.json
+===========================================================
 
-{'name': '2.notes',
+{'name': '002.notes',
  'type': 'table',
  'valid': False,
- 'place': '2.notes.tsv',
+ 'place': '002.notes.tsv',
  'labels': ['mc',
             'mn',
             'quarterbeats',
@@ -25,7 +25,7 @@ To reproduce: frictionless validate 2.notes.resource.json
             'chord_id'],
  'stats': {'errors': 5,
            'warnings': 0,
-           'seconds': 0.016,
+           'seconds': 0.02,
            'md5': 'bec8870c802906894940b22e51ac5624',
            'sha256': 'dc14a29724064f6a6d75c974c274103b8bfbfeb8e41dfa8a9b7a33107d5c3019',
            'bytes': 3510,

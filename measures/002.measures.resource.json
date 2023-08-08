@@ -1,7 +1,7 @@
 {
-  "name": "2.measures",
+  "name": "002.measures",
   "type": "table",
-  "path": "2.measures.tsv",
+  "path": "002.measures.tsv",
   "scheme": "file",
   "format": "tsv",
   "mediatype": "text/tsv",

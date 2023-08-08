@@ -1,7 +1,7 @@
 {
-  "name": "1.measures",
+  "name": "002.notes",
   "type": "table",
-  "path": "1.measures.tsv",
+  "path": "002.notes.tsv",
   "scheme": "file",
   "format": "tsv",
   "mediatype": "text/tsv",
@@ -11,7 +11,7 @@
       "delimiter": "\t"
     }
   },
-  "schema": "https://raw.githubusercontent.com/johentsch/ms3/main/schemas/measures/oWlUFOdD06d1_A.schema.yaml",
+  "schema": "https://raw.githubusercontent.com/johentsch/ms3/main/schemas/notes/fTdQI8NzXp0d-g.schema.yaml",
   "creator": {
     "@context": "https://schema.org/",
     "@type": "SoftwareApplication",
