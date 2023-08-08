@@ -25,7 +25,7 @@ To reproduce: frictionless validate 001.notes.resource.json
             'chord_id'],
  'stats': {'errors': 9,
            'warnings': 0,
-           'seconds': 0.07,
+           'seconds': 0.035,
            'md5': '0897e1a984eb075c9cd9a0e89ddcd0ea',
            'sha256': '875b1fe92eac11cc08e284856540d715c6139a41352f9bb1cca7678690914018',
            'bytes': 3369,
