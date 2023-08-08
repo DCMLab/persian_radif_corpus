@@ -135,26 +135,6 @@
         "type": "string"
       },
       {
-        "name": "tempo",
-        "type": "string"
-      },
-      {
-        "name": "qpm",
-        "type": "string"
-      },
-      {
-        "name": "metronome_base",
-        "type": "string"
-      },
-      {
-        "name": "metronome_number",
-        "type": "string"
-      },
-      {
-        "name": "metronome_visible",
-        "type": "string"
-      },
-      {
         "name": "slur",
         "title": "Slur",
         "description": "IDs of active slurs that a chord falls under, as a tuple of integers.",
@@ -162,8 +142,8 @@
       }
     ],
     "facet": "chords",
-    "identifier": "FOTrcuFWRDwPsA",
-    "filepath": "chords/FOTrcuFWRDwPsA.schema.yaml"
+    "identifier": "ID-9ilfuy65_eg",
+    "filepath": "chords/ID-9ilfuy65_eg.schema.yaml"
   },
   "creator": {
     "@context": "https://schema.org/",

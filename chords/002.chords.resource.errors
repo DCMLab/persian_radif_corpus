@@ -30,7 +30,7 @@ To reproduce: frictionless validate 002.chords.resource.json
             'slur'],
  'stats': {'errors': 8,
            'warnings': 0,
-           'seconds': 0.026,
+           'seconds': 0.039,
            'md5': '4be550a6a8724a01cb9dfa43d5be19a3',
            'sha256': '885d355d4cb55ce48aaa791df3fd8908e81029a37d3d2bd2633cd233410d4f36',
            'bytes': 6772,
