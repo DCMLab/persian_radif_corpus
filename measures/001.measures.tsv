@@ -1,8 +1,0 @@
-mc	mn	quarterbeats	duration_qb	keysig	timesig	act_dur	mc_offset	numbering_offset	dont_count	barline	breaks	repeats	next
-1	1	0	6.75	0	4/4	27/16	0			double	line	firstMeasure	2
-2	2	27/4	5.5	0	4/4	11/8	0			double	line		3
-3	3	49/4	5.5	0	4/4	11/8	0			double	line		4
-4	4	71/4	7.0	0	4/4	7/4	0			double	line		5
-5	5	99/4	6.25	0	4/4	25/16	0			double	line		6
-6	6	31	3.25	0	4/4	13/16	0				line		7
-7	7	137/4	7.0	0	4/4	7/4	-3/4					lastMeasure	-1
