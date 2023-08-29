@@ -18,6 +18,8 @@
     <showUnprintable>1</showUnprintable>
     <showFrames>1</showFrames>
     <showMargins>0</showMargins>
+    <metaTag name="Analyst">Dariush Talāi</metaTag>
+    <metaTag name="Engraver">Anna Yuferova </metaTag>
     <metaTag name="arranger"></metaTag>
     <metaTag name="composer"></metaTag>
     <metaTag name="copyright"></metaTag>
@@ -27,9 +29,9 @@
     <metaTag name="movementTitle"></metaTag>
     <metaTag name="platform">Microsoft Windows</metaTag>
     <metaTag name="poet"></metaTag>
-    <metaTag name="source"></metaTag>
-    <metaTag name="translator"></metaTag>
-    <metaTag name="workNumber"></metaTag>
+    <metaTag name="source">Mirza Abdollah</metaTag>
+    <metaTag name="translator">Dariush Talāi</metaTag>
+    <metaTag name="workNumber">139</metaTag>
     <metaTag name="workTitle">Daramad</metaTag>
     <Part>
       <Staff id="1">
