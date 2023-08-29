@@ -1,2 +1,7 @@
 .mscbackup/
+<<<<<<< HEAD
 .DS_Store
+=======
+.DS_Store
+*.resource.json
+>>>>>>> main
