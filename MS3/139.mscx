@@ -125,7 +125,6 @@
           </Text>
         </VBox>
       <Measure len="187/16">
-        <irregular>1</irregular>
         <measureNumberMode>2</measureNumberMode>
         <LayoutBreak>
           <subtype>line</subtype>
