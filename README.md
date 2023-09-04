@@ -1,4 +1,4 @@
-# Persian radif toy-corpus
+# Radif toy-corpus
 
 
 
