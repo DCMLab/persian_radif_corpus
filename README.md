@@ -11,7 +11,7 @@ Although it could evolve into a comprehensive corpus of the Radif, at present it
 This corpus is based on the "Radif of Mirza Abdollah" notated by Dariush Talāi. 
 
 ##  Encoding guidelines
-A draft of encoding guidelines, including guidelines for encoding Radif-specific notation, can be found [here] (https://github.com/DCMLab/persian_radif_corpus/wiki/Encoding-guidelines).
+A draft of encoding guidelines, including guidelines for encoding Radif-specific notation, can be found [here](https://github.com/DCMLab/persian_radif_corpus/wiki/Encoding-guidelines).
 
 
 ## File naming and directory structure
