@@ -5,7 +5,7 @@
 ## Introduction
 
 This repository was developed as part of an internship on the Radif of Mirza Abdollah, which is of central importance in Persian art-music.
-Although it could evolve into a comprehensive corpus of the Radif, at present it contains a "toy corpus" of six key Gushes from the Dastgâh-e Chahârgâh.
+Although it could evolve into a comprehensive corpus of the Radif, at present it contains a "toy corpus" of a few key Gushes from the Dastgâh-e Chahârgâh.
 
 ## Primary source
 This corpus is based on the "Radif of Mirza Abdollah" notated by Dariush Talāi. 
